@@ -1,17 +1,17 @@
 {
  "alert_ref": 3074,
  "alert_ref_alt": 2261,
- "credit": 0.6154307515999695,
+ "credit": 0.7368194321270285,
  "digest_day": "2026-11-29",
  "started": true,
  "status": {
   "hourly_limit": 250,
   "last_error": null,
-  "last_run": 1795958931.0639997,
+  "last_run": 1795988861.9139483,
   "left": 240,
-  "next_run": 1795966131.3333106,
+  "next_run": 1795996061.9986556,
   "paused_reason": null,
-  "per_day": 13.2,
+  "per_day": 13.5,
   "renewal": "2026-12-28T00:00:00+00:00"
  }
 }
