@@ -1,17 +1,17 @@
 {
- "alert_ref": 4483,
- "alert_ref_alt": 3203,
- "credit": 0.11101573559275213,
- "digest_day": "2026-12-13",
+ "alert_ref": 4721,
+ "alert_ref_alt": 2272,
+ "credit": 0.22070105007281882,
+ "digest_day": "2026-12-14",
  "started": true,
  "status": {
   "hourly_limit": 250,
   "last_error": null,
-  "last_run": 1797205941.4304104,
-  "left": 186,
-  "next_run": 1797213142.0573323,
+  "last_run": 1797258208.016039,
+  "left": 180,
+  "next_run": 1797265408.1813252,
   "paused_reason": null,
-  "per_day": 58.6,
+  "per_day": 70.8,
   "renewal": "2026-12-28T00:00:00+00:00"
  }
 }
